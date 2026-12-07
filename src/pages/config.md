@@ -9,6 +9,7 @@
   - [Getting started](guides/index.md)
     - [Install in Claude](guides/getting-started/claude.md)
     - [Install in GitHub Copilot](guides/getting-started/copilot.md)
+    - [Set up the connector manually](guides/getting-started/manual-setup.md)
   - [Tool reference](guides/reference.md)
   - [Skills](guides/skills.md)
   - [Support](support/index.md)

@@ -1,5 +1,5 @@
 ---
-title: Install the plugin in Claude
+title: Install in Claude
 description: Install the Adobe for Developers plugin and its skills in Claude Code or Claude Desktop.
 ---
 
@@ -9,14 +9,7 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 ## Before you begin
 
-* An Adobe account with access to the organization and services you want to use.
-* Claude Desktop or Claude Code, signed in.
-
-<InlineAlert variant="warning" slots="text"/>
-
-The connector uses a production endpoint, not a sandbox. Start with read-only requests and use a dedicated test project for changes.
-
-Installing the plugin does not grant additional Adobe access. Your existing permissions still apply.
+Review the [shared prerequisites and production warning](../index.md#before-you-begin). For this guide, use Claude Desktop or Claude Code, signed in.
 
 ## Claude Desktop
 
@@ -35,8 +28,6 @@ Installing the plugin does not grant additional Adobe access. Your existing perm
 
 1. Complete Adobe sign-in when prompted.
 1. Start a new chat and [verify the installation](#verify-the-installation).
-
-If the plugin's skills are available but the connector does not activate, [set up the connector manually](#set-up-the-connector-manually). This fallback is not a replacement for installing the plugin.
 
 ## Claude Code
 
@@ -71,6 +62,10 @@ If you are already in a Claude Code session, the equivalent installation command
 
 After installing this way, continue from step 3 above.
 
+## Set up the connector manually
+
+If you use Claude Desktop and the plugin's skills are available but the connector does not activate, follow the [manual setup guide](manual-setup.md). This fallback is not a replacement for installing the plugin.
+
 ## Verify the installation
 
 1. Check that the plugin's skills are available:
@@ -89,49 +84,14 @@ After installing this way, continue from step 3 above.
 
 Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts because client approval behavior varies.
 
-## Set up the connector manually
+## Next steps
 
-Use this fallback only when both conditions apply:
+Use the [skills guide](../skills.md) to choose a workflow. Check the [tool reference](../reference.md) for available operations and inputs.
 
-* You use Claude Desktop.
-* The plugin's skills are available, but the hosted connector does not activate.
+## Related links
 
-If plugin installation itself fails, [contact support](../../support/index.md). An MCP-only connection is not a complete plugin installation.
-
-Before you begin:
-
-* Install a current [Node.js LTS release](https://nodejs.org/) and make sure `npx` is accessible to Claude Desktop.
-* Check that your organization's policies allow manual MCP connections.
-
-<InlineAlert variant="warning" slots="text"/>
-
-The plugin's own approval hooks may not apply to a manually configured server. Review client permissions and every proposed change.
-
-1. Locate `claude_desktop_config.json`:
-
-   * **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
-   * **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
-
-1. Create the file if it is absent. If it already exists, back it up and add the connection inside its existing `mcpServers` object. Preserve other servers and avoid adding a duplicate Adobe for Developers connection.
-
-   For a new file, use this complete configuration:
-
-   ```json
-   {
-     "mcpServers": {
-       "adobe-for-developers": {
-         "command": "npx",
-         "args": [
-           "mcp-remote@latest",
-           "https://adp-connector.adobe.io/mcp"
-         ]
-       }
-     }
-   }
-   ```
-
-1. Save valid JSON without comments or trailing commas. On first use, `npx` may need network access to download `mcp-remote`.
-1. Fully quit Claude Desktop, rather than only closing its window, and reopen it. On macOS, use **Command + Q**.
-1. Complete Adobe sign-in in the browser when prompted, then repeat the [verification steps](#verify-the-installation).
-
-[Back to Getting started](../index.md)
+* [Getting started](../index.md)
+* [Install in GitHub Copilot](copilot.md)
+* [Set up the connector manually](manual-setup.md)
+* [FAQ](../../support/faq.md)
+* [Support](../../support/index.md)

@@ -34,6 +34,7 @@ Page content is in [src/pages](src/pages):
 - [Getting started](src/pages/guides/index.md)
   - [Claude installation guide](src/pages/guides/getting-started/claude.md)
   - [GitHub Copilot installation guide](src/pages/guides/getting-started/copilot.md)
+  - [Manual connector setup](src/pages/guides/getting-started/manual-setup.md)
 - [Tool reference](src/pages/guides/reference.md)
 - [Skills](src/pages/guides/skills.md)
 - [Support](src/pages/support/index.md) and [FAQ](src/pages/support/faq.md)

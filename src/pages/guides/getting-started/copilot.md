@@ -1,5 +1,5 @@
 ---
-title: Install the plugin in GitHub Copilot
+title: Install in GitHub Copilot
 description: Install the Adobe for Developers plugin and its skills in GitHub Copilot CLI or the GitHub Copilot app.
 ---
 
@@ -9,14 +9,7 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 ## Before you begin
 
-* An Adobe account with access to the organization and services you want to use.
-* GitHub Copilot CLI or the GitHub Copilot app, signed in.
-
-<InlineAlert variant="warning" slots="text"/>
-
-The connector uses a production endpoint, not a sandbox. Start with read-only requests and use a dedicated test project for changes.
-
-Installing the plugin does not grant additional Adobe access. Your existing permissions still apply.
+Review the [shared prerequisites and production warning](../index.md#before-you-begin). For this guide, use GitHub Copilot CLI or the GitHub Copilot app, signed in.
 
 ## GitHub Copilot CLI
 
@@ -91,4 +84,13 @@ After installing this way, continue from step 3 above.
 
 Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts because client approval behavior varies.
 
-[Back to Getting started](../index.md)
+## Next steps
+
+Use the [skills guide](../skills.md) to choose a workflow. Check the [tool reference](../reference.md) for available operations and inputs.
+
+## Related links
+
+* [Getting started](../index.md)
+* [Install in Claude](claude.md)
+* [FAQ](../../support/faq.md)
+* [Support](../../support/index.md)
