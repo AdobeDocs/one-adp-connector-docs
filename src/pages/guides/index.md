@@ -5,8 +5,8 @@ description: Install the Adobe for Developers plugin in a supported client to se
 
 # Getting started
 
-Search, build, and distribute with Adobe, right from your AI coding agent.
-Once installed, you can search [Adobe's developer documentation](https://developer.adobe.com/), set up APIs, credentials, I/O Events, and start and deploy App Builder apps, all through natural language.
+Search, build, and distribute with Adobe from your AI coding agent.
+Once installed, you can search [Adobe's developer documentation](https://developer.adobe.com/), set up APIs, credentials, I/O Events, and start and deploy App Builder apps by describing what you want.
 The capability to distribute your apps on Adobe Exchange is coming soon.
 
 ## Install the plugin
@@ -21,7 +21,7 @@ Choose an installation guide for your desktop app or CLI.
 
 Install the plugin in Claude Code or Claude Desktop.
 
-* [Installation guide](getting-started/claude.md)
+* [Install in Claude](getting-started/claude.md)
 
 ![GitHub icon](../assets/github.png)
 
@@ -29,4 +29,4 @@ Install the plugin in Claude Code or Claude Desktop.
 
 Install the plugin in GitHub Copilot CLI or the GitHub Copilot app.
 
-* [Installation guide](getting-started/copilot.md)
+* [Install in GitHub Copilot](getting-started/copilot.md)

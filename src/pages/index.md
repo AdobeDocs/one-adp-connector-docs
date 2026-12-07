@@ -24,27 +24,27 @@ Search, build, and distribute right from your AI coding agent.
 
 ## Overview
 
-The **Adobe for Developers** plugin brings the capabilities of Adobe's developer platform into the AI coding agent you already use. Describe what you want to build, and your agent draws on [Adobe's documentation](https://developer.adobe.com/) and [Developer Console](https://developer.adobe.com/console) to find the right API, set up access, wire up events, start your app, and help you reach customers.
+The **Adobe for Developers** plugin brings the capabilities of Adobe's developer platform into the AI coding agent you already use. Describe what you want to build, and your agent draws on [Adobe's documentation](https://developer.adobe.com/) and [Developer Console](https://developer.adobe.com/console). The agent then finds the right API, sets up access, configures events, starts your app, and helps you reach customers.
 
 You don't need to know Adobe's terminology. Say "I want to call the Adobe Firefly API" or "notify my webhook when my Lightroom job finishes", and your agent guides you through the choices and does the setup. It works with the same projects, credentials, and events you see in the Developer Console.
 
 ### What you get
 
-* **Answers grounded in Adobe's documentation.** Ask a question about Adobe's APIs, SDKs, and platform, and get a clear answer with links to the source pages.
-* **Setup by conversation.** Your agent creates the [Developer Console](https://developer.adobe.com/console/) project, adds the API, and creates the credential. Add more APIs to an existing project or credential as your app grows. Review the projects, workspaces, and credentials you already have, or open the Developer Console to view a client secret.
-* **Events, ready to receive.** Subscribe to Adobe I/O Events at your webhook or read them from a journal. You can also send sample events to test your setup, and find out why events are not arriving.
-* **A running start on App Builder.** Create the project and workspaces, select a template, get starter code, and deploy, all from your agent. App Builder setup uses the Adobe I/O CLI on your computer, so you need Node.js and the CLI installed, and a desktop or command-line client such as Claude or GitHub Copilot.
-* **A path to your customers.** Create and manage your Adobe Exchange listings and versions, and submit them for review, from the same conversation. Coming soon.
+* **Search documentation.** Ask a question about Adobe's APIs, SDKs, and platform, and get a clear answer with links to the source pages.
+* **Set up APIs.** Your agent creates the [Developer Console](https://developer.adobe.com/console/) project, adds the API, and creates the credential. Add more APIs to an existing project or credential as your app grows. Review the projects, workspaces, and credentials you already have, or open the Developer Console to view a client secret.
+* **Subscribe to events.** Receive Adobe I/O Events at your webhook or read them from a journal. You can also send sample events to test your setup, and find out why events are not arriving.
+* **Build App Builder apps.** Create the project and workspaces, select a template, get starter code, and deploy, all from your agent. App Builder setup uses the Adobe I/O CLI on your computer, so you need Node.js and the CLI installed, and a desktop or command-line client such as Claude or GitHub Copilot.
+* **Coming soon: Distribute on Adobe Exchange.** Create and manage your Adobe Exchange listings and versions, and submit them for review, from the same conversation.
 
 ### Why connect it
 
 * **Work where you already work.** Search, set up, build, and distribute from your AI coding agent, with Adobe's platform behind it.
-* **Go from idea to a working API call quickly.** Whether you are new to Adobe or have built on it for years, your agent handles the setup so you can focus on your goal.
-* **Your account, your access.** You sign in with your Adobe ID, and your agent can only see and change what your account already has access to.
+* **Go from idea to a working API call quickly.** Whether you are new to Adobe or have built on it for years, your agent handles the setup so you can focus on building.
+* **Your account, your access.** You sign in with your Adobe account, and your agent can only see and change what your account already has access to.
 
 ### Get started
 
-Connect the plugin to Claude or GitHub Copilot, sign in with your Adobe ID, and start asking. See [Getting started](guides/index.md) to connect the plugin to your client, and the [tool reference](guides/reference.md) and [skills](guides/skills.md) for the complete list.
+Connect the plugin to Claude or GitHub Copilot, sign in with your Adobe account, and start asking. See [Getting started](guides/index.md) to connect the plugin to your client, and the [tool reference](guides/reference.md) and [skills](guides/skills.md) for the complete list.
 
 <InlineAlert variant="warning" slots="text, text"/>
 
