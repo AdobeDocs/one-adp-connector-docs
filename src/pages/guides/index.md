@@ -5,9 +5,8 @@ description: Install the Adobe for Developers plugin in a supported client to se
 
 # Getting started
 
-Search, build, and distribute with Adobe from your AI coding agent.
+Search Adobe documentation and build with Adobe APIs from your AI coding agent.
 Once installed, you can search [Adobe's developer documentation](https://developer.adobe.com/), set up APIs, credentials, I/O Events, and start and deploy App Builder apps by describing what you want.
-The capability to distribute your apps on Adobe Exchange is coming soon.
 
 ## Install the plugin
 
