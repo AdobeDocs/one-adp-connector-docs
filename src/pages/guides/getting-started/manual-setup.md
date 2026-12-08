@@ -14,7 +14,7 @@ If plugin installation itself fails, [contact support](../../support/index.md). 
 
 ## Before you begin
 
-Review the [shared prerequisites and production warning](../index.md#before-you-begin).
+Review the [shared prerequisites](../index.md#before-you-begin).
 
 * Install a current [Node.js LTS release](https://nodejs.org/) and make sure `npx` is accessible to Claude Desktop.
 * Check that your organization's policies allow manual MCP connections.

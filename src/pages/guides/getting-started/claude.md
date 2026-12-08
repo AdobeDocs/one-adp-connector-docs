@@ -9,7 +9,11 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 ## Before you begin
 
-Review the [shared prerequisites and production warning](../index.md#before-you-begin). For this guide, use Claude Desktop or Claude Code, signed in.
+Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use Claude Desktop or Claude Code, signed in.
+
+<InlineAlert variant="info" slots="text"/>
+
+Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
 
 ## Claude Desktop
 

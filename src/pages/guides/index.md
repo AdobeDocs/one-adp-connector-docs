@@ -13,11 +13,9 @@ Once installed, you can search [Adobe's developer documentation](https://develop
 * An Adobe account with access to the organization and services you want to use.
 * A supported desktop app or CLI, signed in. Choose Claude Desktop, Claude Code, GitHub Copilot CLI, or the GitHub Copilot app.
 
-<InlineAlert variant="warning" slots="text"/>
+<InlineAlert variant="info" slots="text"/>
 
-The connector uses a production endpoint, not a sandbox. Start with read-only requests and use a dedicated test project for changes.
-
-Installing the plugin does not grant additional Adobe access. Your existing permissions still apply.
+Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
 
 ## Install the plugin
 
