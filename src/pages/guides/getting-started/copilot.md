@@ -1,37 +1,44 @@
 ---
-title: Install the plugin in GitHub Copilot
+title: Install in GitHub Copilot
 description: Install the Adobe for Developers plugin and its skills in GitHub Copilot CLI or the GitHub Copilot app.
 ---
 
 # Install in GitHub Copilot
 
-The Adobe for Developers plugin includes the connector and companion [skills](../skills.md) for common Adobe developer workflows. Follow the steps for GitHub Copilot CLI or the GitHub Copilot desktop app.
+The Adobe for Developers plugin includes the connector and companion [skills](../skills.md) for common Adobe developer workflows. Follow the steps for GitHub Copilot CLI or the GitHub Copilot app.
 
 ## Before you begin
 
-* Have an Adobe account with access to the organization and services you want to use.
-* Install GitHub Copilot CLI or the GitHub Copilot app and sign in to your client.
+Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use GitHub Copilot CLI or the GitHub Copilot app, signed in.
 
-<InlineAlert variant="warning" slots="text"/>
+<InlineAlert variant="info" slots="text"/>
 
-The connector uses a production endpoint, not a sandbox. Start with read-only requests and use a dedicated test project for changes. Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
+Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
 
 ## GitHub Copilot CLI
 
-Run these commands in a terminal:
+1. Add the Adobe skills marketplace from a terminal:
 
-```shell
-copilot plugin marketplace add adobe/skills
-copilot plugin install adobe-for-developers@adobe-skills
-```
+   ```shell
+   copilot plugin marketplace add adobe/skills
+   ```
 
-Check that the plugin is installed and enabled:
+1. Install the plugin:
 
-```shell
-copilot plugin list
-```
+   ```shell
+   copilot plugin install adobe-for-developers@adobe-skills
+   ```
 
-Start a new Copilot CLI session and complete Adobe sign-in when prompted. Run `/mcp` inside the session to check that the **Adobe for Developers** server is available.
+1. Check that the plugin is installed and enabled:
+
+   ```shell
+   copilot plugin list
+   ```
+
+1. Start a new GitHub Copilot CLI session.
+1. Complete Adobe sign-in when prompted.
+1. Run `/mcp` inside the session to check that the **Adobe for Developers** server is available.
+1. [Verify the installation](#verify-the-installation). Confirm that the companion skills are available and a connector tool returns data matching your Adobe access.
 
 If you are already in a Copilot CLI session, the equivalent installation commands are:
 
@@ -40,7 +47,7 @@ If you are already in a Copilot CLI session, the equivalent installation command
 /plugin install adobe-for-developers@adobe-skills
 ```
 
-Start a new session after installing, then [verify the installation](#verify-the-installation).
+After installing this way, continue from step 3 above.
 
 ## GitHub Copilot app
 
@@ -59,7 +66,9 @@ Start a new session after installing, then [verify the installation](#verify-the
    ![Adobe for Developers plugin in the GitHub Copilot app with its Install button](../../assets/installation/copilot-app-install-plugin.png)
 
 1. Open **Customize > Installed** and confirm that the plugin is enabled.
-1. Complete Adobe sign-in when prompted, start a new session, and [verify the installation](#verify-the-installation).
+1. Complete Adobe sign-in when prompted.
+1. Start a new session.
+1. [Verify the installation](#verify-the-installation).
 
 ## Verify the installation
 
@@ -75,6 +84,17 @@ Start a new session after installing, then [verify the installation](#verify-the
 1. Choose an organization, then ask the plugin to list its projects.
 1. Confirm that a connector tool runs and returns real data matching your expected access. An installed plugin alone does not prove that the connector is authenticated and working.
 
-Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts; client approval behavior varies.
+<InlineAlert variant="warning" slots="text"/>
 
-[Back to Getting started](../index.md)
+Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts because client approval behavior varies.
+
+## Next steps
+
+Use the [skills guide](../skills.md) to choose a workflow. Check the [tool reference](../reference.md) for available operations and inputs.
+
+## Related links
+
+* [Getting started](../index.md)
+* [Install in Claude](claude.md)
+* [FAQ](../../support/faq.md)
+* [Support](../../support/index.md)

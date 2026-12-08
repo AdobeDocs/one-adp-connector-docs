@@ -5,9 +5,17 @@ description: Install the Adobe for Developers plugin in a supported client to se
 
 # Getting started
 
-Search, build, and distribute with Adobe, right from your AI coding agent.
-Once installed, you can search [Adobe's developer documentation](https://developer.adobe.com/), set up APIs, credentials, I/O Events, and start and deploy App Builder apps, all through natural language.
-The capability to distribute your apps on Adobe Exchange is coming soon.
+Search Adobe documentation and build with Adobe APIs from your AI coding agent.
+Once installed, you can search [Adobe's developer documentation](https://developer.adobe.com/), set up APIs, credentials, I/O Events, and start and deploy App Builder apps by describing what you want.
+
+## Before you begin
+
+* An Adobe account with access to the organization and services you want to use.
+* A supported desktop app or CLI, signed in. Choose Claude Desktop, Claude Code, GitHub Copilot CLI, or the GitHub Copilot app.
+
+<InlineAlert variant="info" slots="text"/>
+
+Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
 
 ## Install the plugin
 
@@ -21,7 +29,7 @@ Choose an installation guide for your desktop app or CLI.
 
 Install the plugin in Claude Code or Claude Desktop.
 
-* [Installation guide](getting-started/claude.md)
+* [Install in Claude](getting-started/claude.md)
 
 ![GitHub icon](../assets/github.png)
 
@@ -29,4 +37,8 @@ Install the plugin in Claude Code or Claude Desktop.
 
 Install the plugin in GitHub Copilot CLI or the GitHub Copilot app.
 
-* [Installation guide](getting-started/copilot.md)
+* [Install in GitHub Copilot](getting-started/copilot.md)
+
+## If the Claude Desktop connector does not activate
+
+If the plugin's skills are available but the hosted connector does not activate, [set up the connector manually](getting-started/manual-setup.md). This fallback is not a replacement for installing the plugin.

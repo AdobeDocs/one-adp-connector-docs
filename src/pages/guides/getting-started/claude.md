@@ -1,5 +1,5 @@
 ---
-title: Install the plugin in Claude
+title: Install in Claude
 description: Install the Adobe for Developers plugin and its skills in Claude Code or Claude Desktop.
 ---
 
@@ -9,12 +9,11 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 ## Before you begin
 
-* Have an Adobe account with access to the organization and services you want to use.
-* Install Claude Desktop or Claude Code and sign in to your client.
+Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use Claude Desktop or Claude Code, signed in.
 
-<InlineAlert variant="warning" slots="text"/>
+<InlineAlert variant="info" slots="text"/>
 
-The connector uses a production endpoint, not a sandbox. Start with read-only requests and use a dedicated test project for changes. Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
+Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
 
 ## Claude Desktop
 
@@ -34,24 +33,29 @@ The connector uses a production endpoint, not a sandbox. Start with read-only re
 1. Complete Adobe sign-in when prompted.
 1. Start a new chat and [verify the installation](#verify-the-installation).
 
-If the plugin's skills are available but the connector does not activate, use the [manual MCP server setup](#manual-mcp-server-setup). This fallback is not a replacement for installing the plugin.
-
 ## Claude Code
 
-Run these commands in a terminal:
+1. Add the Adobe skills marketplace from a terminal:
 
-```shell
-claude plugin marketplace add adobe/skills
-claude plugin install adobe-for-developers@adobe-skills
-```
+   ```shell
+   claude plugin marketplace add adobe/skills
+   ```
 
-Check that the plugin is installed and enabled:
+1. Install the plugin:
 
-```shell
-claude plugin list
-```
+   ```shell
+   claude plugin install adobe-for-developers@adobe-skills
+   ```
 
-Start a new Claude Code session and complete Adobe sign-in when prompted. The connector and companion skills are available in subsequent sessions.
+1. Check that the plugin is installed and enabled:
+
+   ```shell
+   claude plugin list
+   ```
+
+1. Start a new Claude Code session.
+1. Complete Adobe sign-in when prompted.
+1. [Verify the installation](#verify-the-installation). Confirm that the companion skills are available and a connector tool returns data matching your Adobe access.
 
 If you are already in a Claude Code session, the equivalent installation commands are:
 
@@ -60,7 +64,11 @@ If you are already in a Claude Code session, the equivalent installation command
 /plugin install adobe-for-developers@adobe-skills
 ```
 
-Start a new session after installing, then [verify the installation](#verify-the-installation).
+After installing this way, continue from step 3 above.
+
+## Set up the connector manually
+
+If you use Claude Desktop and the plugin's skills are available but the connector does not activate, follow the [manual setup guide](manual-setup.md). This fallback is not a replacement for installing the plugin.
 
 ## Verify the installation
 
@@ -76,43 +84,18 @@ Start a new session after installing, then [verify the installation](#verify-the
 1. Choose an organization, then ask the plugin to list its projects.
 1. Confirm that a connector tool runs and returns real data matching your expected access. An installed plugin alone does not prove that the connector is authenticated and working.
 
-Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts; client approval behavior varies.
-
-## Manual MCP server setup
-
-Use this fallback only for Claude Desktop when the plugin's skills are available but the hosted connector does not activate. Your organization's policies must allow manual MCP connections. If plugin installation itself fails, [contact support](../../support/index.md) instead of treating an MCP-only connection as a complete plugin installation.
-
-Install a current [Node.js LTS release](https://nodejs.org/) and make sure `npx` is accessible to Claude Desktop.
-
 <InlineAlert variant="warning" slots="text"/>
 
-The plugin's own approval hooks may not apply to a manually configured server. Review client permissions and every proposed change.
+Before any write operation, verify the target organization and test project. Review proposed changes and approval prompts because client approval behavior varies.
 
-1. Locate `claude_desktop_config.json`:
+## Next steps
 
-   * **macOS**: `~/Library/Application Support/Claude/claude_desktop_config.json`
-   * **Windows**: `%APPDATA%\Claude\claude_desktop_config.json`
+Use the [skills guide](../skills.md) to choose a workflow. Check the [tool reference](../reference.md) for available operations and inputs.
 
-1. Create the file if it is absent. If it already exists, back it up and add the connection inside its existing `mcpServers` object. Preserve other servers and avoid adding a duplicate Adobe for Developers connection.
+## Related links
 
-   For a new file, use this complete configuration:
-
-   ```json
-   {
-     "mcpServers": {
-       "adobe-for-developers": {
-         "command": "npx",
-         "args": [
-           "mcp-remote@latest",
-           "https://adp-connector.adobe.io/mcp"
-         ]
-       }
-     }
-   }
-   ```
-
-1. Save valid JSON without comments or trailing commas. On first use, `npx` may need network access to download `mcp-remote`.
-1. Fully quit Claude Desktop, rather than only closing its window, and reopen it. On macOS, use **Command+Q**.
-1. Complete Adobe sign-in in the browser when prompted, then repeat the [verification steps](#verify-the-installation).
-
-[Back to Getting started](../index.md)
+* [Getting started](../index.md)
+* [Install in GitHub Copilot](copilot.md)
+* [Set up the connector manually](manual-setup.md)
+* [FAQ](../../support/faq.md)
+* [Support](../../support/index.md)
