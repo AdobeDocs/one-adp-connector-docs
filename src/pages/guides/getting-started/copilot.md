@@ -7,10 +7,6 @@ description: Install the beta Adobe for Developers integration and its skills in
 
 The Adobe for Developers plugin includes the connector and companion [skills](../skills.md) for common Adobe developer workflows. Follow the steps for GitHub Copilot CLI or the GitHub Copilot app.
 
-<InlineAlert variant="info" slots="text"/>
-
-The Adobe for Developers integration with GitHub Copilot is in beta.
-
 ## Before you begin
 
 Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use GitHub Copilot CLI or the GitHub Copilot app, signed in.

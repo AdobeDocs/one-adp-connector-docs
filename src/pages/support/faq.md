@@ -13,7 +13,7 @@ Common questions about using the Adobe for Developers plugin.
 
 ### Which clients are covered by the installation guides?
 
-The [Claude installation guide](../guides/getting-started/claude.md) covers Claude Code and Claude Desktop. The [GitHub Copilot installation guide (Beta)](../guides/getting-started/copilot.md) covers GitHub Copilot CLI and the GitHub Copilot app. The Adobe for Developers integration with GitHub Copilot is in beta.
+The [Claude installation guide](../guides/getting-started/claude.md) covers Claude Code and Claude Desktop. The [GitHub Copilot installation guide (Beta)](../guides/getting-started/copilot.md) covers GitHub Copilot CLI and the GitHub Copilot app.
 
 <AccordionItem slots="heading, text"/>
 

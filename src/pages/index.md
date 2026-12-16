@@ -33,7 +33,7 @@ Describe what you want in your own words. Say "I want to call the Adobe Firefly 
 * **Search documentation.** Ask a question about Adobe's APIs, SDKs, and platform, and get a clear answer with links to the source pages.
 * **Set up APIs.** Your agent creates the [Developer Console](https://developer.adobe.com/console/) project, adds the API, and creates the credential. Add more APIs to an existing project or credential as your app grows. Review the projects, workspaces, and credentials you already have, or open the Developer Console to view a client secret.
 * **Subscribe to events.** Receive Adobe I/O Events at your webhook or read them from a journal. You can also send sample events to test your setup, and find out why events are not arriving.
-* **Build App Builder apps.** Create the project and workspaces, select a template, get starter code, and deploy, all from your agent. App Builder setup uses the Adobe I/O CLI on your computer, so you need Node.js and the CLI installed, and a desktop or command-line client such as Claude or GitHub Copilot (Adobe integration in beta).
+* **Build App Builder apps.** Create the project and workspaces, select a template, get starter code, and deploy, all from your agent. App Builder setup uses the Adobe I/O CLI on your computer, so you need Node.js and the CLI installed, and a desktop or command-line client such as Claude or GitHub Copilot (Beta).
 
 ### Why use Adobe for Developers
 
@@ -43,7 +43,7 @@ Describe what you want in your own words. Say "I want to call the Adobe Firefly 
 
 ### Get started
 
-Connect the plugin to Claude or GitHub Copilot (Adobe integration in beta), sign in with your Adobe account, and start asking. See [Getting started](guides/index.md) to connect the plugin to your client, and the [tool reference](guides/reference.md) and [skills](guides/skills.md) for the complete list.
+Connect the plugin to Claude or GitHub Copilot (Beta), sign in with your Adobe account, and start asking. See [Getting started](guides/index.md) to connect the plugin to your client, and the [tool reference](guides/reference.md) and [skills](guides/skills.md) for the complete list.
 
 <InlineAlert variant="warning" slots="text, text"/>
 
