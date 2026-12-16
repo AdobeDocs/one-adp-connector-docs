@@ -1,15 +1,15 @@
 ---
-title: Adobe for Developers plugin
-description: Search Adobe documentation and build with Adobe APIs from your AI coding agent.
+title: Adobe for Developers
+description: Search, build, and deploy from your AI coding agent.
 ---
 
 <Superhero slots="image, heading, text, buttons" background="rgb(37, 37, 37)"/>
 
 ![Adobe for Developers banner](assets/adobe-for-developers-hero-wide-banner.svg)
 
-# Adobe for Developers plugin
+# Adobe for Developers
 
-Search Adobe documentation and build with Adobe APIs from your AI coding agent.
+Search, build, and deploy from your AI coding agent.
 
 [Get started](guides/index.md)
 
@@ -26,7 +26,7 @@ Search Adobe documentation and build with Adobe APIs from your AI coding agent.
 
 The **Adobe for Developers** plugin brings the capabilities of Adobe's developer platform into the AI coding agent you already use. Describe what you want to build, and your agent draws on [Adobe's documentation](https://developer.adobe.com/) and [Developer Console](https://developer.adobe.com/console). The agent then finds the right API, sets up access, configures events, and starts your app.
 
-You don't need to know Adobe's terminology. Say "I want to call the Adobe Firefly API" or "notify my webhook when my Lightroom job finishes", and your agent guides you through the choices and does the setup. It works with the same projects, credentials, and events you see in the Developer Console.
+Describe what you want in your own words. Say "I want to call the Adobe Firefly API" or "notify my webhook when my Lightroom job finishes", and your agent guides you through the choices and does the setup. It works with the same projects, credentials, and events you see in the Developer Console.
 
 ### What you get
 
@@ -35,11 +35,11 @@ You don't need to know Adobe's terminology. Say "I want to call the Adobe Firefl
 * **Subscribe to events.** Receive Adobe I/O Events at your webhook or read them from a journal. You can also send sample events to test your setup, and find out why events are not arriving.
 * **Build App Builder apps.** Create the project and workspaces, select a template, get starter code, and deploy, all from your agent. App Builder setup uses the Adobe I/O CLI on your computer, so you need Node.js and the CLI installed, and a desktop or command-line client such as Claude or GitHub Copilot.
 
-### Why connect it
+### Why use Adobe for Developers
 
 * **Work where you already work.** Search, set up, build, and deploy from your AI coding agent, with Adobe's platform behind it.
-* **Go from idea to a working API call quickly.** Whether you are new to Adobe or have built on it for years, your agent handles the setup so you can focus on building.
-* **Your account, your access.** You sign in with your Adobe account, and your agent can only see and change what your account already has access to.
+* **Go from idea to a working API call quickly.** Your agent handles the setup so you can focus on building.
+* **Sign in with your Adobe account.** The agent can view and change only what your account can already access.
 
 ### Get started
 
