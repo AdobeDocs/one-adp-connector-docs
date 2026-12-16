@@ -13,4 +13,4 @@
   - [Tool reference](guides/reference.md)
   - [Skills](guides/skills.md)
   - [Support](support/index.md)
-    - [FAQ](support/faq.md)
+  - [FAQ](support/faq.md)
