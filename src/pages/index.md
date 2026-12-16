@@ -1,5 +1,5 @@
 ---
-title: Adobe for Developers
+title: Adobe for Developers plugin
 description: Search, build, and deploy from your AI coding agent.
 ---
 
@@ -7,7 +7,7 @@ description: Search, build, and deploy from your AI coding agent.
 
 ![Adobe for Developers banner](assets/adobe-for-developers-hero-wide-banner.svg)
 
-# Adobe for Developers
+# Adobe for Developers plugin
 
 Search, build, and deploy from your AI coding agent.
 
