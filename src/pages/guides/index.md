@@ -38,7 +38,3 @@ Install the plugin in Claude Code or Claude Desktop.
 Install the plugin in GitHub Copilot CLI or the GitHub Copilot app.
 
 * [Install in GitHub Copilot (Beta)](getting-started/copilot.md)
-
-## If the Claude Desktop connector does not activate
-
-If the plugin's skills are available but the hosted connector does not activate, [set up the connector manually](getting-started/manual-setup.md). This fallback is not a replacement for installing the plugin.
