@@ -11,7 +11,7 @@ Once installed, you can search [Adobe's developer documentation](https://develop
 ## Before you begin
 
 * An Adobe account with access to the organization and services you want to use.
-* A supported desktop app or CLI, signed in. Choose Claude Desktop, Claude Code, GitHub Copilot CLI, or the GitHub Copilot app.
+* A supported desktop app or CLI, signed in. Choose Claude Desktop, Claude Code, GitHub Copilot CLI, or the GitHub Copilot app. The Adobe for Developers integration with GitHub Copilot is in beta.
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -33,11 +33,11 @@ Install the plugin in Claude Code or Claude Desktop.
 
 ![GitHub icon](../assets/github.png)
 
-### GitHub Copilot
+### GitHub Copilot (Beta)
 
-Install the plugin in GitHub Copilot CLI or the GitHub Copilot app.
+Install the plugin in GitHub Copilot CLI or the GitHub Copilot app. This Adobe integration is in beta.
 
-* [Install in GitHub Copilot](getting-started/copilot.md)
+* [Install in GitHub Copilot (Beta)](getting-started/copilot.md)
 
 ## If the Claude Desktop connector does not activate
 

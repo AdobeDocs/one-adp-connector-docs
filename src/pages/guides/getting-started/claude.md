@@ -95,7 +95,7 @@ Use the [skills guide](../skills.md) to choose a workflow. Check the [tool refer
 ## Related links
 
 * [Getting started](../index.md)
-* [Install in GitHub Copilot](copilot.md)
+* [Install in GitHub Copilot (Beta)](copilot.md)
 * [Set up the connector manually](manual-setup.md)
 * [FAQ](../../support/faq.md)
 * [Support](../../support/index.md)
