@@ -11,10 +11,6 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use GitHub Copilot CLI or the GitHub Copilot app, signed in.
 
-<InlineAlert variant="info" slots="text"/>
-
-Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
-
 ## GitHub Copilot CLI
 
 1. Add the Adobe skills marketplace from a terminal:
