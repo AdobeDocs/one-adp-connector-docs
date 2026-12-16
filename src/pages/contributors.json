@@ -10,7 +10,7 @@
         "https://avatars.githubusercontent.com/u/64650336?v=4",
         "https://avatars.githubusercontent.com/u/153588552?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/config",
@@ -20,7 +20,7 @@
         "https://avatars.githubusercontent.com/u/171782058?v=4",
         "https://avatars.githubusercontent.com/u/153588552?v=4"
       ],
-      "lastUpdated": "12/14/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/guides/",
@@ -29,7 +29,7 @@
         "https://avatars.githubusercontent.com/u/64650336?v=4",
         "https://avatars.githubusercontent.com/u/153588552?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/guides/getting-started/claude",
@@ -37,7 +37,7 @@
         "https://avatars.githubusercontent.com/u/6910192?v=4",
         "https://avatars.githubusercontent.com/u/64650336?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/guides/getting-started/copilot",
@@ -45,7 +45,7 @@
         "https://avatars.githubusercontent.com/u/6910192?v=4",
         "https://avatars.githubusercontent.com/u/64650336?v=4"
       ],
-      "lastUpdated": "12/8/2026"
+      "lastUpdated": "12/16/2026"
     },
     {
       "page": "/guides/getting-started/manual-setup",
@@ -79,9 +79,10 @@
     {
       "page": "/support/faq",
       "avatars": [
+        "https://avatars.githubusercontent.com/u/6910192?v=4",
         "https://avatars.githubusercontent.com/u/64650336?v=4"
       ],
-      "lastUpdated": "11/20/2026"
+      "lastUpdated": "12/16/2026"
     }
   ],
   ":type": "sheet"
