@@ -11,10 +11,6 @@ The Adobe for Developers plugin includes the connector and companion [skills](..
 
 Review the [shared prerequisites](../index.md#before-you-begin). For this guide, use Claude Desktop or Claude Code, signed in.
 
-<InlineAlert variant="info" slots="text"/>
-
-Installing the plugin does not grant additional Adobe access; your existing permissions still apply.
-
 ## Claude Desktop
 
 1. Open Claude Desktop and select **Customize**.
@@ -95,7 +91,7 @@ Use the [skills guide](../skills.md) to choose a workflow. Check the [tool refer
 ## Related links
 
 * [Getting started](../index.md)
-* [Install in GitHub Copilot](copilot.md)
+* [Install in GitHub Copilot (Beta)](copilot.md)
 * [Set up the connector manually](manual-setup.md)
 * [FAQ](../../support/faq.md)
 * [Support](../../support/index.md)
